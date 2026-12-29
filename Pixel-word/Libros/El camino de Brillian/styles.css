@@ -1,0 +1,48 @@
+body{
+  background-color: rgb(4, 110, 197);
+  margin: 30px;
+  text-align: center;
+}
+
+h1, p, h2{
+  font-size: 17px;
+  color: rgb(8, 8, 8);
+  padding: 0;margin: 2px;
+}
+
+h1{
+  font-size: 30px;
+}
+
+a{
+  color: rgb(18, 31, 221);
+}
+
+button{
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 15px;
+  border-color: black;
+}
+
+button:hover{
+  background-color: grey;
+  padding: 20px;
+}
+
+div{
+  margin: 0;
+  padding: 0;
+}
+
+.tit{
+  font-size: 50px;
+  color: rgb(0, 0, 0);
+}
+
+#XXX{
+  background-color: rgb(58, 237, 243);
+  border-radius: 20px;
+  padding: 0;
+}
+
